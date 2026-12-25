@@ -56,9 +56,3 @@ def extract_resume_text(file_path):
 
     return text
 
-streamlit
-sentence-transformers
-scikit-learn
-pandas
-pymupdf
-python-docx
